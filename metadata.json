@@ -1,0 +1,6 @@
+{
+  "name": "LMS Madrasah MIN 1 Banyuwangi",
+  "description": "Learning Ecosystem Terpadu MIN 1 Banyuwangi dengen AI Assistant, Dashboard Supervisi Guru, Kelola Materi, Tugas & Kuis, E-Raport, Presensi, Perpustakaan, Forum Diskusi, dan Gamifikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
